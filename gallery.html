@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ============== Google-font ========= -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:200,300,400,500,600,700,800,900" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ============== font-icons ========= -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+  <!-- ============== bootstrap ========= -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+
+  <!-- ============== main.css ========= -->
+  <link rel="stylesheet" href="css/gallery.css" />
+
+  <!-- ✅ AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <title>Gallery</title>
+</head>
+<body>
+
+  <!-- Gallery Section -->
+  <div class="gallery d-flex justify-content-center align-items-center mb-4" data-aos="fade-down">
+    <h1 class="text-white">Gallery</h1>
+  </div>
+
+  <div class="container">
+    <div class="row g-3">
+      <!-- ✅ كل صورة فيها أنيميشن بسيط -->
+      <div class="col-md-3" data-aos="zoom-in">
+        <div class="image">
+          <img src="images/gallery/img-1.jpg" class="img-fluid" alt="img-1">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="image">
+          <img src="images/gallery/img-2.jpg" class="img-fluid" alt="img-2">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="image">
+          <img src="images/gallery/img-3.jpg" class="img-fluid" alt="img-3">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="image">
+          <img src="images/gallery/img-4.jpg" class="img-fluid" alt="img-4">
+        </div>
+      </div>
+      <!-- باقي الصور -->
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="image">
+          <img src="images/gallery/img-5.jpg" class="img-fluid" alt="img-5">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="image">
+          <img src="images/gallery/img-6.jpg" class="img-fluid" alt="img-6">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="image">
+          <img src="images/gallery/img-7.jpg" class="img-fluid" alt="img-7">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="image">
+          <img src="images/gallery/img-8.jpg" class="img-fluid" alt="img-8">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="400">
+        <div class="image">
+          <img src="images/gallery/img-9.jpg" class="img-fluid" alt="img-9">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="400">
+        <div class="image">
+          <img src="images/gallery/img-10.jpg" class="img-fluid" alt="img-10">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="400">
+        <div class="image">
+          <img src="images/gallery/img-11.jpg" class="img-fluid" alt="img-11">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="400">
+        <div class="image">
+          <img src="images/gallery/img-12.jpg" class="img-fluid" alt="img-12">
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="500">
+        <div class="image">
+          <img src="images/gallery/img-13.jpg" class="img-fluid" alt="img-13">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============== JS Files ========= -->
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/index.js"></script>
+
+  <!-- ✅ AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000, // مدة الأنيميشن بالمللي ثانية
+      once: true,     // الأنيميشن يشتغل مرة واحدة بس
+      offset: 100,    // يبدأ قبل ما العنصر يدخل الشاشة بـ100px
+    });
+  </script>
+
+</body>
+</html>

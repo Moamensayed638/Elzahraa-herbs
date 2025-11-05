@@ -1,0 +1,15 @@
+.gallery
+{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../images/gallery/bg.webp'); 
+    background-repeat: no-repeat;
+    background-size: cover;        
+    background-position: center;   
+    min-height: 60vh;
+}
+
+h1
+{
+    font-size: 80px;
+    font-weight: 400;
+
+}
